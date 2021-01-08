@@ -1,6 +1,7 @@
 # SenseGlove
 
-A continuación se muestra toda la documentación relativa al proyecto de IoT denominado SenseGlove organizada por apartados, desde la explicación y contexto de la idea, seguimiento y forma de trabajo en el transcurso del proyecto, hasta la explicación del desarrollo del código. 
+A continuación se muestra toda la documentación (adicional al ) relativa al proyecto de IoT denominado SenseGlove organizada por apartados, desde la explicación y contexto de la idea, seguimiento y forma de trabajo en el transcurso del proyecto, hasta la explicación del desarrollo del código. 
+
 
 <!-- INDICE -->
 <details open="open">
