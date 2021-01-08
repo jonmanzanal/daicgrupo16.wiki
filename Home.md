@@ -25,6 +25,4 @@ A continuación se muestra toda la documentación (adicional al [README](https:/
   </ol>
 </details>
 
-<p align="center">
 ![dibujo](https://user-images.githubusercontent.com/43879255/104038366-4e641d80-51d5-11eb-9f4c-c92a4f081daf.png)
-</p>
