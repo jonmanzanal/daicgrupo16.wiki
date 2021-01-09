@@ -34,3 +34,24 @@ Los campos que se almacenan son los siguientes:
 * **Start_time,stop_time y time**: Son variables autogeneradas por influxDB, la única relevante en nuestro caso es time, indica la hora de la publicación a la BD.
 * **Field**: Nombre de la variable, en este caso hace referencia a los sensores (sensor1, sensor2, sensor3)
 * **Value**: Tiempo de pulsación del sensor.
+
+
+InfluxDB también tiene una herramienta que permite ver los datos en modo gráfico en lugar de modo tabla. La siguiente imagen se puede visualizar los datos de cada uno de los 3 sensores a lo largo del tiempo en un gráfico de líneas.
+
+![sensores](https://user-images.githubusercontent.com/43879255/104094672-9b59f980-5292-11eb-9a88-19289d104696.JPG)
+
+# Visualización en Grafana
+
+Para poder vincular Grafana con nuestra base de datos de InfluxDB, desde Grafana hay una opción de "Data sources" donde se puede indicar que el origen de los datos proviene de InfluxDB, luego hay que introducir las variables mencionadas en el procedimiento anterior (bucket, org, token).
+
+Una vez vinculado, se crea el primer Dashboard en Grafana y se le añade un panel, el cual se puede definir a partir de una query en código de Flux.
+En este caso, realizamos un panel por cada sensor, se indica en r._field si queremos los valores del campo "sensor1", "sensor2" o "sensor3".
+``` 
+from(bucket:"grupodaic16's Bucket")
+  |> range(start:-1h)  //Aquí se indica la hora o fecha de inicio desde la que se desea extraer los datos.
+  |> filter(fn:(r) =>
+    r._measurement == "mem" and
+    r._field == "sensor1"
+  )
+  |> aggregateWindow(every: 1m, fn: mean)
+``` 
