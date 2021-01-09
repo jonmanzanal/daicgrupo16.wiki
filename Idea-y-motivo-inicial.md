@@ -1,7 +1,3 @@
-# Modo de trabajo
-A causa de la pandemia, la forma de trabajo ha sido realiza de forma remota mayoritariamente. Para ello hemos utilizado la plataforma discord para compartir la pantalla y los recursos necesarios para desarrollar el proyecto.  
-Además, se quedó algún día de forma presencial para probar las raspberry y poder resolver los problemas de una forma más sencilla.
-
 # Motivo Inicial  
 Actualmente a causa de la pandemia, el mundo está pasando por una situación la cual está alejando a las personas o no tiene posibilidad de estar en contacto con sus seres queridos tanto como le gustaría. Por ello nuestro dispositivo tiene la idea de ayudar a que las personas puedan estar más unidas y simular el contacto físico el cual no es posible por el peligro de extender más el virus.  
 
