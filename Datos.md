@@ -54,4 +54,8 @@ from(bucket:"grupodaic16's Bucket")
     r._field == "sensor1"
   )
   |> aggregateWindow(every: 1m, fn: mean)
+
 ``` 
+En la siguiente imagen se muestra el panel de Grafana filtrando por los datos de los últimos 15 minutos.
+
+![grafanasens](https://user-images.githubusercontent.com/43879255/104095930-d7dd2380-5299-11eb-8676-392e8fff40f5.png)
