@@ -17,6 +17,8 @@ MQTT es un protocolo ligero con el encabezado TCP más corto y ayuda a lograr un
 
 Al utilizar MQTT, en vez de conectarse mediante Bluetooth como se digo primeramente, se ha utilizado Wifi.
 
+![funcionamiento-de-MQTT](https://user-images.githubusercontent.com/43879255/104096114-cfd1b380-529a-11eb-9f69-bbc30288d4f2.jpg)
+
 ## Panel de supervisión
 Cómo panel de supervisión se planteó utilizar Kibana, ya que es una herramienta útil y muy completa. Sin embargo, al final decidimos utilizar InfuxDB como BD y Grafana para mostrar los datos. Se utilizo estas tecnologías en vez de las primeras dichas, porque la instalación de InfluxDB es más sencilla al tener el programa directamente en InfluxDB y por la simpleza de escribir los datos directamente desde programa en Python.
 
