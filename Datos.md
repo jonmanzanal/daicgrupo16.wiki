@@ -1,4 +1,4 @@
-# Gestión de los datos
+# InfluxDB y posteo de los datos
 
 El script de la parte receptora o "servidora" va publicando los datos a la base de datos. En este caso, se ha decidido usar como base de datos InfluxDB Cloud2.0. Para crear una BD en InfluxDB se debe generar un token con un período de vida determinado, 1 año mismamente.
 
@@ -23,3 +23,14 @@ La sintaxis para postear los datos con la estructura que necesitamos en nuestro 
      data = "mem,host=host1 sensor1="+str(count_for_vibrator[0])+",sensor2="+str(count_for_vibrator[1])+",sensor3="+str(count_for_vibrator[2])
      print(data)
 ``` 
+
+# Estructura de los datos en InfluxDB
+
+En la siguiente imagen se muestra la estructura y los campos que se almacenan, en este caso para el sensor3.
+
+![Sens3](https://user-images.githubusercontent.com/43879255/104035405-61c1b980-51d2-11eb-9170-50745e36e413.JPG)
+
+Los campos que se almacenan son los siguientes:
+* **Start_time,stop_time y time**: Son variables autogeneradas por influxDB, la única relevante en nuestro caso es time, indica la hora de la publicación a la BD.
+* **Field**: Nombre de la variable, en este caso hace referencia a los sensores (sensor1, sensor2, sensor3)
+* **Value**: Tiempo de pulsación del sensor.
