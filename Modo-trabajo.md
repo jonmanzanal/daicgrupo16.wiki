@@ -8,7 +8,7 @@ El desarrolo se ha divido en tres springs de la siguiente manera:
 
 **Sprint2(01/01-05/01)**  
 * MQTT   
-* Grafana/influx  
+* Grafana/influxdb  
 * Giroscopio    
 
 **Sprint3(06/01-10/01)**  
